@@ -425,6 +425,314 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LED:WS2812"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "WS2812"
+				(at 1.27 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812.pdf"
+				(at 2.54 -9.525 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P1.6mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WS2812_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "WS2812_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "WS2812_1_1"
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_SparkFun-PowerSymbol:GND"
 			(power global)
 			(pin_names
@@ -1722,6 +2030,18 @@
 		(uuid "1bf674c1-8715-48a2-a073-8570dc66d729")
 	)
 	(junction
+		(at 41.91 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27a94325-3620-437e-9740-8b5c13d1f8ec")
+	)
+	(junction
+		(at 38.1 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28a78096-9c61-4db4-aed1-fa85efbc02cc")
+	)
+	(junction
 		(at 19.05 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1738,6 +2058,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f045382-ba71-4ea9-8c43-ceefe43e10c3")
+	)
+	(junction
+		(at 19.05 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f2bfe80-d95e-4381-8780-24acb7f0ebd9")
 	)
 	(junction
 		(at 41.91 27.94)
@@ -1757,6 +2083,10 @@
 		(color 0 0 0 0)
 		(uuid "d88f82cf-6447-413b-a2ae-8fce85817064")
 	)
+	(no_connect
+		(at 130.81 88.9)
+		(uuid "f7624803-ae68-486b-ada8-3a0b56474ca0")
+	)
 	(wire
 		(pts
 			(xy 41.91 20.32) (xy 41.91 21.59)
@@ -1766,6 +2096,16 @@
 			(type default)
 		)
 		(uuid "00c7e488-c61a-4ff3-bbd8-ba04938f600c")
+	)
+	(wire
+		(pts
+			(xy 41.91 68.58) (xy 57.15 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0649b7b9-5511-4ce7-947b-bbec69347dfe")
 	)
 	(wire
 		(pts
@@ -1789,6 +2129,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 124.46) (xy 166.37 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18da7b27-64fe-40e5-a922-5a64d76c2ad6")
+	)
+	(wire
+		(pts
 			(xy 177.8083 86.36) (xy 190.5 86.36)
 		)
 		(stroke
@@ -1806,6 +2156,16 @@
 			(type default)
 		)
 		(uuid "1b755b22-56e5-48de-a627-1c81b08bb004")
+	)
+	(wire
+		(pts
+			(xy 173.99 124.46) (xy 173.99 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bbe39a3-73ae-4366-a7f2-577ef8b4296c")
 	)
 	(wire
 		(pts
@@ -1829,6 +2189,46 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 73.66) (xy 38.1 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d680fc-5510-4930-8687-8d5c1d446cd8")
+	)
+	(wire
+		(pts
+			(xy 166.37 116.84) (xy 166.37 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39f0168a-7938-4c27-aa1b-42d26319b200")
+	)
+	(wire
+		(pts
+			(xy 114.3 101.6) (xy 130.81 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41490f52-72f9-4bd5-a944-7cfa7f7baa89")
+	)
+	(wire
+		(pts
+			(xy 19.05 73.66) (xy 19.05 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4495d26d-4818-4266-9d6b-8460a7d19e49")
+	)
+	(wire
+		(pts
 			(xy 34.29 46.99) (xy 38.1 46.99)
 		)
 		(stroke
@@ -1849,6 +2249,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 104.14) (xy 130.81 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c23a030-cf42-4aba-86e9-e946d363622f")
+	)
+	(wire
+		(pts
 			(xy 146.05 127) (xy 146.05 130.81)
 		)
 		(stroke
@@ -1856,6 +2266,16 @@
 			(type default)
 		)
 		(uuid "53e124c8-c590-49f0-bd0b-e9d892a31fa8")
+	)
+	(wire
+		(pts
+			(xy 114.3 109.22) (xy 130.81 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54533a71-68ab-4687-aa44-c353cc7b730d")
 	)
 	(wire
 		(pts
@@ -1889,6 +2309,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8083 81.28) (xy 190.5 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6782ad67-b498-4b9b-8c2a-99580efd745c")
+	)
+	(wire
+		(pts
 			(xy 119.38 76.2) (xy 130.81 76.2)
 		)
 		(stroke
@@ -1899,6 +2329,16 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 73.66) (xy 19.05 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1ba081-74bb-4471-812a-d48d59dc874c")
+	)
+	(wire
+		(pts
 			(xy 19.05 46.99) (xy 24.13 46.99)
 		)
 		(stroke
@@ -1906,6 +2346,16 @@
 			(type default)
 		)
 		(uuid "726771f5-dd4d-451e-afc9-786459097263")
+	)
+	(wire
+		(pts
+			(xy 173.99 114.3) (xy 173.99 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77119be8-c468-472e-b303-660e9b443319")
 	)
 	(wire
 		(pts
@@ -1936,6 +2386,26 @@
 			(type default)
 		)
 		(uuid "7f37a892-f7d4-4646-bb31-2c829f96a768")
+	)
+	(wire
+		(pts
+			(xy 161.29 114.3) (xy 173.99 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b8a890-bcc5-4b96-b2e5-321d7cf01ce9")
+	)
+	(wire
+		(pts
+			(xy 161.29 81.28) (xy 172.7283 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817511c5-5141-48a7-9ec6-55d2e38a809b")
 	)
 	(wire
 		(pts
@@ -1979,6 +2449,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 106.68) (xy 130.81 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9484da5b-b6cc-4020-856c-1a1ddef72f78")
+	)
+	(wire
+		(pts
 			(xy 132.08 63.5) (xy 132.08 64.77)
 		)
 		(stroke
@@ -1986,6 +2466,16 @@
 			(type default)
 		)
 		(uuid "9dbbd9ec-f027-4eb3-a257-7a586d4a724f")
+	)
+	(wire
+		(pts
+			(xy 177.8 83.82) (xy 190.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9e8a2c-2755-4a57-9123-6d7eb4440f5c")
 	)
 	(wire
 		(pts
@@ -1999,6 +2489,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 73.66) (xy 19.05 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0660c7c-bcca-4a4c-9826-1a69bcd14ac8")
+	)
+	(wire
+		(pts
 			(xy 38.1 52.07) (xy 38.1 46.99)
 		)
 		(stroke
@@ -2006,6 +2506,16 @@
 			(type default)
 		)
 		(uuid "a1dd3bf6-95d3-4e53-b010-4af6c53d78da")
+	)
+	(wire
+		(pts
+			(xy 38.1 68.58) (xy 41.91 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ef3c78-7a8d-4565-bf5b-453846d6c3d3")
 	)
 	(wire
 		(pts
@@ -2029,6 +2539,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 83.82) (xy 172.72 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa3e287a-93ca-45f6-aef9-b11b0df22415")
+	)
+	(wire
+		(pts
 			(xy 38.1 27.94) (xy 41.91 27.94)
 		)
 		(stroke
@@ -2036,6 +2556,16 @@
 			(type default)
 		)
 		(uuid "b20b0b6c-0b96-4394-a398-666b92daed7f")
+	)
+	(wire
+		(pts
+			(xy 19.05 68.58) (xy 24.13 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65e6193-6d64-45f7-a993-8135c3a020b4")
 	)
 	(wire
 		(pts
@@ -2109,6 +2639,46 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 99.06) (xy 130.81 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c99cd42b-a037-4d1f-9071-e8e9419d6d86")
+	)
+	(wire
+		(pts
+			(xy 41.91 67.31) (xy 41.91 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cacd3e80-9c37-4e2b-96ba-17a6d7d0bc26")
+	)
+	(wire
+		(pts
+			(xy 161.29 116.84) (xy 166.37 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0460dba-f690-49d6-b4ed-f68a11af2f8a")
+	)
+	(wire
+		(pts
+			(xy 38.1 73.66) (xy 38.1 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f050ef-fb88-44df-822c-576c495ae853")
+	)
+	(wire
+		(pts
 			(xy 177.8 88.9) (xy 190.5 88.9)
 		)
 		(stroke
@@ -2136,6 +2706,16 @@
 			(type default)
 		)
 		(uuid "de91ed14-fe0a-4b6e-84b2-d401383f009e")
+	)
+	(wire
+		(pts
+			(xy 34.29 68.58) (xy 38.1 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0faa3c9-5688-4d48-aa5d-2e7f1c8d6e96")
 	)
 	(wire
 		(pts
@@ -2189,6 +2769,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 60.96) (xy 41.91 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6971815-75c3-4a77-ab0a-1b3d09b86694")
+	)
+	(wire
+		(pts
 			(xy 119.38 73.66) (xy 119.38 76.2)
 		)
 		(stroke
@@ -2217,6 +2807,26 @@
 		)
 		(uuid "671e39c3-652b-4060-b11c-64b4f280c32d")
 	)
+	(label "SW_BUTTON"
+		(at 114.3 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88c8913d-ec8d-4a0e-b5fa-b2b7549d5374")
+	)
+	(label "SW_BUTTON"
+		(at 57.15 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a97cff93-7e96-4b1f-b298-e3a16eb44988")
+	)
 	(label "GPIO0{slash}BOOT"
 		(at 114.3 81.28 0)
 		(effects
@@ -2237,6 +2847,17 @@
 		)
 		(uuid "f909ced9-614b-47db-b475-666aaf91300a")
 	)
+	(hierarchical_label "~{H_INT}"
+		(shape input)
+		(at 114.3 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1747383f-e7f8-42bd-98f2-30df0f1e3b65")
+	)
 	(hierarchical_label "USB_D+"
 		(shape input)
 		(at 190.5 88.9 0)
@@ -2248,6 +2869,17 @@
 		)
 		(uuid "19ad09cc-23e1-4f2c-8c16-a1447d2793c7")
 	)
+	(hierarchical_label "RST_BNO"
+		(shape input)
+		(at 114.3 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "40d279a9-7c58-4aee-961b-0fba312945c9")
+	)
 	(hierarchical_label "USB_D-"
 		(shape input)
 		(at 190.5 86.36 0)
@@ -2258,6 +2890,50 @@
 			(justify left)
 		)
 		(uuid "7306896f-cd04-4b87-b473-319025ab57ac")
+	)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 114.3 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "774ce717-56ff-4914-a1b1-b004175bef3b")
+	)
+	(hierarchical_label "GNNS_RX"
+		(shape input)
+		(at 190.5 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca0a679e-aad2-4652-9c50-a2ecbd599f69")
+	)
+	(hierarchical_label "SDA"
+		(shape input)
+		(at 114.3 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6c86a9d-b402-4dec-b7ca-51f5931cc3e3")
+	)
+	(hierarchical_label "GNSS_tX"
+		(shape input)
+		(at 190.5 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dec488a4-24f6-473d-853b-0bdc9540f5ed")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -2333,6 +3009,85 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 29.21 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d952042-e722-4e36-88f0-144069d716be")
+		(property "Reference" "SW3"
+			(at 29.21 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 29.21 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_6.7x4.1mm_W6.73mm_P2.54mm_LowProfile_JPin"
+			(at 29.21 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 29.21 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df7fc9b6-2056-4d3f-a0fb-dbf6d56c1066")
+		)
+		(pin "2"
+			(uuid "cf3db8b3-8725-4326-b47f-e7ce955a78cf")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -2694,6 +3449,100 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812")
+		(at 30.48 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "256cebc6-5df5-40b0-9eec-06277c89446d")
+		(property "Reference" "D6"
+			(at 40.64 92.6398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812"
+			(at 40.64 95.1798 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
+			(at 31.75 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812.pdf"
+			(at 33.02 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 30.48 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "208d4007-ad0d-45d1-812a-b5dff283599d")
+		)
+		(pin "2"
+			(uuid "b585641e-bac3-4594-a54b-337d27f48168")
+		)
+		(pin "4"
+			(uuid "8814cf95-2cc1-436f-b727-8fbc25f39515")
+		)
+		(pin "1"
+			(uuid "b5072750-d00b-4636-8c64-0cbcbe91e480")
+		)
+		(pin "3"
+			(uuid "98f684e9-5c9d-4153-976d-25ed9a9fb41c")
+		)
+		(pin "6"
+			(uuid "257cae26-4776-4b00-bff2-7697ac60e22e")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 119.38 64.77 0)
 		(unit 1)
@@ -2772,6 +3621,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 175.2683 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f205dd6-dfa6-486c-9c15-dc08fee37236")
+		(property "Reference" "R24"
+			(at 171.7123 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 180.0943 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.2683 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.2683 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 175.2683 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "809359e0-1ea6-4841-9c24-f0a30ad959d8")
+		)
+		(pin "1"
+			(uuid "aae083e1-b222-4ae0-b3e0-cb172373cb17")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 19.05 54.61 0)
 		(unit 1)
@@ -2844,6 +3772,165 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 173.99 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56a3b2dd-3f64-440c-b61b-0950e935fb0a")
+		(property "Reference" "R22"
+			(at 176.276 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 175.514 122.682 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 173.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7cebfaf3-7367-4806-8dc3-c9f406f8fecf")
+		)
+		(pin "1"
+			(uuid "a81956bc-78a6-4ab8-bbbd-428a244cce3b")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 41.91 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "594f6741-9b19-41b2-80e5-b739c39cd44b")
+		(property "Reference" "#PWR055"
+			(at 41.91 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 41.91 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 41.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63fcaed1-cee8-4591-810a-5e20bb0f0b94")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -3011,6 +4098,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 173.99 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a6ceb3a-ae6c-4331-8a98-2afcceed29a7")
+		(property "Reference" "#PWR053"
+			(at 173.99 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 173.99 129.54 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 173.99 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98f06815-12f7-4376-81e6-424ddb96aaf8")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 175.2683 86.36 90)
 		(unit 1)
@@ -3163,6 +4328,87 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 41.91 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86b67622-d7b4-4158-8f92-207126b740c2")
+		(property "Reference" "R25"
+			(at 44.196 63.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 43.434 65.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 41.91 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ae818436-3509-4f96-9d8f-6920298cc192")
+		)
+		(pin "1"
+			(uuid "1939b695-e2a1-40f8-b586-2d6b3fd22bee")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3478,6 +4724,84 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 19.05 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2fea364-4cf4-4074-ac16-83c6817c3c52")
+		(property "Reference" "#PWR054"
+			(at 19.05 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 19.05 80.01 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 19.05 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83682942-3ac6-40f1-b99b-98e2ed969895")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -3800,6 +5124,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 166.37 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0d29887-cbdf-4bd4-b838-d90ecfdfa8ec")
+		(property "Reference" "#PWR052"
+			(at 166.37 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 129.54 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfa6c10c-7b69-41b6-836c-9418b604d650")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 177.8 69.85 0)
 		(unit 1)
@@ -4029,6 +5431,245 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 29.21 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed1c15aa-ac32-4ea3-9e4d-dc3a74f9008f")
+		(property "Reference" "C24"
+			(at 26.67 72.136 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 33.528 72.644 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 29.21 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "60fb10c2-d179-4e63-83cc-6a859695a175")
+		)
+		(pin "1"
+			(uuid "9360e160-eed4-49d9-a7f3-19aba72f40d0")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 175.26 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef951d1e-30d0-492f-ae99-ad4597c92c44")
+		(property "Reference" "R23"
+			(at 171.704 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 180.086 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69bcb20b-11a1-4aab-81d6-a60242610a31")
+		)
+		(pin "1"
+			(uuid "a6c5104c-03a5-4ab3-a134-4b7ada12b0d8")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 166.37 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f848f6c3-b773-4ab8-9ec3-8a749a120336")
+		(property "Reference" "R21"
+			(at 168.656 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 167.894 122.682 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 166.37 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5a979edb-8c1f-4615-8a68-d37b3e21f4f8")
+		)
+		(pin "1"
+			(uuid "595465d6-548a-429d-b731-c965e6065f6d")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/34ba10d0-03f4-40d4-ba9c-40644b08d6e8"
+					(reference "R21")
 					(unit 1)
 				)
 			)

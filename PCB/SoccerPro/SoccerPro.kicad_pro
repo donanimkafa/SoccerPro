@@ -421,7 +421,7 @@
         "uuid": "78dfb780-ab2d-4c88-8882-3036ae25782d"
       }
     ],
-    "used_designators": "R3-18,#FLG1-2,J1,FB1,F1,#PWR9-37,D1-5,C6-15,U2-3,Y1,Q1",
+    "used_designators": "D6,#PWR45-55,C20-24,R20-25,U5,SW3",
     "variants": []
   },
   "sheets": [
@@ -448,6 +448,10 @@
     [
       "4f6a8285-5531-4dc6-92f9-9e983fa8d61a",
       "Battery_Charger"
+    ],
+    [
+      "a2fe827b-0eb0-4b0b-a15c-80291ce083e3",
+      "Power"
     ]
   ],
   "text_variables": {},

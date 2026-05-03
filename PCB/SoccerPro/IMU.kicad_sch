@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "11fbcd1e-60f5-4838-b0ee-4da8a4db2734")
+	(uuid "d934a44d-410f-4b0c-a90b-a5b58b91dd9a")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:C_Small"
@@ -1528,6 +1528,12 @@
 		(uuid "bb7b82ff-c1ff-4ec9-babf-37e9b5577e00")
 	)
 	(junction
+		(at 177.8 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1b6d556-1142-407e-a98a-66f9437822ef")
+	)
+	(junction
 		(at 81.28 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1576,6 +1582,16 @@
 			(type default)
 		)
 		(uuid "13143d28-d5f9-43b5-94d7-9f891f54f9ee")
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "173317fd-9fe2-427e-8c0f-e4150a8e66b5")
 	)
 	(wire
 		(pts
@@ -1819,16 +1835,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 99.06) (xy 187.96 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b680c7c-8bea-41f4-bced-11968047baa6")
-	)
-	(wire
-		(pts
 			(xy 81.28 106.68) (xy 81.28 104.14)
 		)
 		(stroke
@@ -1846,6 +1852,16 @@
 			(type default)
 		)
 		(uuid "799400ee-da78-404e-bda3-e07d8c197110")
+	)
+	(wire
+		(pts
+			(xy 171.45 99.06) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "891c6867-cd26-45ee-8d1a-227c59fcb371")
 	)
 	(wire
 		(pts
@@ -1936,6 +1952,16 @@
 			(type default)
 		)
 		(uuid "a51db30d-d0f5-444b-a89a-51cfd8928e3c")
+	)
+	(wire
+		(pts
+			(xy 177.8 99.06) (xy 187.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5b5b968-b125-4f8b-bf25-8eda41f16a86")
 	)
 	(wire
 		(pts
@@ -2069,6 +2095,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 101.6) (xy 177.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9929ee5-0422-472a-91f5-2a0117cb3cc7")
+	)
+	(wire
+		(pts
 			(xy 171.45 104.14) (xy 176.53 104.14)
 		)
 		(stroke
@@ -2177,15 +2213,16 @@
 		)
 		(uuid "fef99916-bb66-418f-a7bf-5a49510d9597")
 	)
-	(label "RST_BNO"
-		(at 172.72 99.06 0)
+	(hierarchical_label "RST_BNO"
+		(shape input)
+		(at 199.39 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "12b88f1b-a1b4-4998-9340-b762a8245ab5")
+		(uuid "005ac124-d648-40d5-8610-0ae26668e622")
 	)
 	(hierarchical_label "SCL"
 		(shape input)
