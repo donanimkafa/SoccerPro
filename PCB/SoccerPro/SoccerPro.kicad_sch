@@ -98,6 +98,52 @@
 		)
 	)
 	(sheet
+		(at 71.12 55.88)
+		(size 33.02 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f6a8285-5531-4dc6-92f9-9e983fa8d61a")
+		(property "Sheetname" "Battery_Charger"
+			(at 71.12 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery_Charger.kicad_sch"
+			(at 71.12 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 166.37 77.47)
 		(size 20.32 12.7)
 		(exclude_from_sim no)

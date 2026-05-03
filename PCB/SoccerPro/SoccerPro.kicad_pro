@@ -421,7 +421,7 @@
         "uuid": "78dfb780-ab2d-4c88-8882-3036ae25782d"
       }
     ],
-    "used_designators": "R3-15,#FLG1-2,J1,FB1,F1,#PWR9-29,D1-3,C6-13,U2,Y1",
+    "used_designators": "R3-18,#FLG1-2,J1,FB1,F1,#PWR9-37,D1-5,C6-15,U2-3,Y1,Q1",
     "variants": []
   },
   "sheets": [
@@ -444,6 +444,10 @@
     [
       "5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc",
       "IMU"
+    ],
+    [
+      "4f6a8285-5531-4dc6-92f9-9e983fa8d61a",
+      "Battery_Charger"
     ]
   ],
   "text_variables": {},
