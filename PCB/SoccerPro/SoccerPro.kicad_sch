@@ -11,9 +11,29 @@
 		(company "DonanımKafa")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 156.21 63.5) (xy 166.37 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d5d5794-9310-44fe-bd06-f1d0b436db62")
+	)
+	(wire
+		(pts
+			(xy 156.21 66.04) (xy 166.37 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "837af8ef-a7f2-41ac-9d06-67442abf3073")
+	)
 	(sheet
-		(at 116.84 54.61)
-		(size 52.07 68.58)
+		(at 123.19 58.42)
+		(size 33.02 60.96)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -28,7 +48,7 @@
 		)
 		(uuid "34ba10d0-03f4-40d4-ba9c-40644b08d6e8")
 		(property "Sheetname" "ESP32_S3"
-			(at 116.84 53.8984 0)
+			(at 123.19 57.7084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39,7 +59,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU_ESP32-S3.kicad_sch"
-			(at 116.84 123.7746 0)
+			(at 123.19 119.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49,10 +69,192 @@
 				(justify left top)
 			)
 		)
+		(pin "USB_D+" input
+			(at 156.21 63.5 0)
+			(uuid "06146d27-516d-445c-9aa1-c31328077ce5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D-" input
+			(at 156.21 66.04 0)
+			(uuid "60500276-1b88-4d10-bf7c-89370e57e1b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 166.37 77.47)
+		(size 20.32 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc")
+		(property "Sheetname" "IMU"
+			(at 166.37 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IMU.kicad_sch"
+			(at 166.37 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" input
+			(at 166.37 78.74 180)
+			(uuid "111c9fa3-9686-4537-a07a-dadb9499dcc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" input
+			(at 166.37 81.28 180)
+			(uuid "7627e434-9d75-4385-a9c1-06e913da94ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{BOOT}" input
+			(at 166.37 83.82 180)
+			(uuid "3378cf4d-0d58-4ddf-a480-06012b0d4cff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{H_CS}" input
+			(at 166.37 86.36 180)
+			(uuid "fd0dede4-c638-482b-a6fa-ffc5d6b25eba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{H_INT}" input
+			(at 166.37 88.9 180)
+			(uuid "4f8e652e-6a13-4ddb-a1ee-526a84bca259")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 166.37 58.42)
+		(size 20.32 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9420eb79-711c-4c45-b675-84bc9308193a")
+		(property "Sheetname" "USB"
+			(at 166.37 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB.kicad_sch"
+			(at 166.37 70.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_D+" input
+			(at 166.37 63.5 180)
+			(uuid "6550aa70-6a98-4898-9495-2ab14619371f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D-" input
+			(at 166.37 66.04 180)
+			(uuid "d59817c7-49e9-47b2-9f10-ea9e5636e250")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028"
+					(page "3")
 				)
 			)
 		)

@@ -414,9 +414,14 @@
         "filename": "SoccerPro.kicad_sch",
         "name": "Kök",
         "uuid": "14ba9b83-be26-4f15-9a33-7d81038b9028"
+      },
+      {
+        "filename": "system_block.kicad_sch",
+        "name": "System Block",
+        "uuid": "78dfb780-ab2d-4c88-8882-3036ae25782d"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "R3-15,#FLG1-2,J1,FB1,F1,#PWR9-29,D1-3,C6-13,U2,Y1",
     "variants": []
   },
   "sheets": [
@@ -425,8 +430,20 @@
       "Kök"
     ],
     [
+      "78dfb780-ab2d-4c88-8882-3036ae25782d",
+      "System Block"
+    ],
+    [
       "34ba10d0-03f4-40d4-ba9c-40644b08d6e8",
       "ESP32_S3"
+    ],
+    [
+      "9420eb79-711c-4c45-b675-84bc9308193a",
+      "USB"
+    ],
+    [
+      "5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc",
+      "IMU"
     ]
   ],
   "text_variables": {},
