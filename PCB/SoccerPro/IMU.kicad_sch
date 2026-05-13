@@ -1539,6 +1539,12 @@
 		(color 0 0 0 0)
 		(uuid "d645ee6c-8a12-4daa-8754-9f6a6015f535")
 	)
+	(junction
+		(at 100.33 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7e94207-0f28-4ca0-8a32-a3d5da51eb91")
+	)
 	(no_connect
 		(at 110.49 111.76)
 		(uuid "2a1a27d1-f855-4455-ae49-cbe409910f6a")
@@ -1845,6 +1851,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 74.93) (xy 100.33 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77377e56-0f68-46aa-9ff4-11ddf996fe2b")
+	)
+	(wire
+		(pts
 			(xy 199.39 99.06) (xy 199.39 96.52)
 		)
 		(stroke
@@ -1852,6 +1868,36 @@
 			(type default)
 		)
 		(uuid "799400ee-da78-404e-bda3-e07d8c197110")
+	)
+	(wire
+		(pts
+			(xy 81.28 69.85) (xy 88.9 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a76c3c3-da57-4e20-a8a2-6f739a632d52")
+	)
+	(wire
+		(pts
+			(xy 93.98 69.85) (xy 100.33 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84cd54bf-c591-4783-955d-590acbb8a71c")
+	)
+	(wire
+		(pts
+			(xy 81.28 74.93) (xy 88.9 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85bd0d9b-a86d-4050-9f52-9d7a4e94fdbf")
 	)
 	(wire
 		(pts
@@ -1945,6 +1991,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 69.85) (xy 100.33 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4377eef-414f-434d-a097-668207bf89da")
+	)
+	(wire
+		(pts
 			(xy 82.55 96.52) (xy 110.49 96.52)
 		)
 		(stroke
@@ -1972,6 +2028,16 @@
 			(type default)
 		)
 		(uuid "a77152af-b606-4621-a286-d96ee8f51021")
+	)
+	(wire
+		(pts
+			(xy 100.33 72.39) (xy 101.6 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9d4d87b-7fcc-44ff-a673-abc43269baa8")
 	)
 	(wire
 		(pts
@@ -2095,6 +2161,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 72.39) (xy 100.33 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d26e6de4-d779-4bab-b31a-bbf08bf9285d")
+	)
+	(wire
+		(pts
 			(xy 199.39 101.6) (xy 177.8 101.6)
 		)
 		(stroke
@@ -2212,6 +2288,46 @@
 			(type default)
 		)
 		(uuid "fef99916-bb66-418f-a7bf-5a49510d9597")
+	)
+	(label "SCL"
+		(at 91.44 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07f90488-6625-46eb-a19d-0ebd5afba4f2")
+	)
+	(label "SDA"
+		(at 81.28 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fbff764-abc6-4c70-a996-a0c3be173ff6")
+	)
+	(label "SDA"
+		(at 91.44 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c29566f5-9968-4711-8304-1617c0109e1b")
+	)
+	(label "SCL"
+		(at 81.28 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb8866f4-0d70-4268-a97c-ffab53538a13")
 	)
 	(hierarchical_label "RST_BNO"
 		(shape input)
@@ -2466,7 +2582,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 190.5 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2623,7 +2739,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2781,7 +2897,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2860,7 +2976,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.75 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2939,7 +3055,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 99.06 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3478,7 +3594,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 205.74 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3557,7 +3673,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 205.74 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3636,7 +3752,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 190.5 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3841,6 +3957,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 101.6 72.39 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f127ba9-7965-4bf5-ad7d-532d84107076")
+		(property "Reference" "#PWR058"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 105.41 72.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b6aa295-ce96-4b7c-b336-ba90d8846b9e")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 179.07 104.14 90)
 		(unit 1)
@@ -3871,7 +4066,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 179.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3950,7 +4145,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 99.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4200,7 +4395,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 190.5 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4243,6 +4438,85 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 91.44 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2e001d2-9e98-4a24-8b43-ef6e735fcb9d")
+		(property "Reference" "R27"
+			(at 87.63 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 95.758 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed4cbd70-f3b2-4df8-928e-4e36c2ebf6df")
+		)
+		(pin "2"
+			(uuid "ea4b7067-1283-4f37-a95c-e4148ae4bd23")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc"
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -4357,7 +4631,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.86 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4400,6 +4674,85 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 91.44 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe398ff7-72e6-42bb-b483-627c04eee6d4")
+		(property "Reference" "R26"
+			(at 87.63 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 95.758 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 91.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 91.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81db2f37-04f0-4876-9a8b-968cb6552c6a")
+		)
+		(pin "2"
+			(uuid "26dab03d-8cbf-4946-adad-936c4a36b9b5")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/5ee28e7a-b28d-421f-bfbd-e18eb79ea6fc"
+					(reference "R26")
 					(unit 1)
 				)
 			)

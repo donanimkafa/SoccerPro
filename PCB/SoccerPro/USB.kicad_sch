@@ -2082,6 +2082,12 @@
 		(uuid "2fa9ca00-ce6b-4ac5-a4e7-4c37a80d722a")
 	)
 	(junction
+		(at 77.47 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5983aa79-17a0-4296-b03c-bf07420e7a5d")
+	)
+	(junction
 		(at 101.6 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2319,7 +2325,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 111.76) (xy 77.47 116.84)
+			(xy 77.47 111.76) (xy 77.47 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2619,6 +2625,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 115.57) (xy 77.47 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd77452-61ad-46a1-9127-d972b712b1a2")
+	)
+	(wire
+		(pts
 			(xy 100.33 73.66) (xy 114.3 73.66)
 		)
 		(stroke
@@ -2626,6 +2642,16 @@
 			(type default)
 		)
 		(uuid "eda07087-590a-47b6-ab80-5973c95a80d8")
+	)
+	(wire
+		(pts
+			(xy 73.66 115.57) (xy 77.47 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4b3e24b-4072-4495-9c9e-1f08e34adbae")
 	)
 	(wire
 		(pts
@@ -2811,7 +2837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 175.26 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2932,6 +2958,85 @@
 			(project "SoccerPro"
 				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/9420eb79-711c-4c45-b675-84bc9308193a"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 73.66 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1aa2d5ee-4c8b-4587-8a02-3d7c36a31f9f")
+		(property "Reference" "#FLG05"
+			(at 71.755 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 69.85 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 73.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0243fef1-f893-4555-a62b-12022b1fd1ad")
+		)
+		(instances
+			(project "SoccerPro"
+				(path "/14ba9b83-be26-4f15-9a33-7d81038b9028/9420eb79-711c-4c45-b675-84bc9308193a"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -3173,7 +3278,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3408,7 +3513,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 110.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3799,7 +3904,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
 			(at 166.37 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -3956,7 +4061,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4037,7 +4142,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-882D"
 			(at 111.76 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4119,7 +4224,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-882D"
 			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4198,7 +4303,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 83.82 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4511,7 +4616,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 110.49 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4592,7 +4697,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-882D"
 			(at 111.76 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4674,7 +4779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 157.48 80.01 0)
 			(hide yes)
 			(show_name no)
